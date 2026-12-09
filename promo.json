@@ -1,14 +1,14 @@
 {
   "apps": [
     {
-      "name": "Weeding Dress Makeup",
-      "packageName": "com.mm.wedding.salon.bridal.makeup.girls.games",
-      "targetAsin": "B07FLD5PS4",
-      "storeUrl": "https://www.amazon.com/Bridal-Makeup-Prince-Wedding-Fashion/dp/B07FLD5PS4",
-      "rewardedVideoURL": "https://files.catbox.moe/xa1ohy.mp4"
+      "name": "Superhero Car Racing OL",
+      "packageName": "com.dts.open.world.fight.brainrot",
+      "targetAsin": "B0GFF6GCKY",
+      "storeUrl": "https://www.amazon.com/Superhero-Mega-Stunt-Racing-Games/dp/B0GFF6GCKY",
+      "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
     },
     {
-      "name": "Midnight Car Racing",
+      "name": "Midnight Car Racing OL",
       "packageName": "com.car.racing.midnight.dts",
       "targetAsin": "B0GX34M692",
       "storeUrl": "https://www.amazon.com/Miami-Midnight-Car-Racing-Simulator/dp/B0GX34M692",
@@ -22,11 +22,11 @@
       "rewardedVideoURL": "https://res.cloudinary.com/dabvtnnc/video/upload/v1795523688/Shadow_Slayer_V3.mp4"
     },
     {
-      "name": "ArmyShooting Game Ag",
-      "packageName": "com.wkg.fps.fire.gun.shooting.games",
-      "targetAsin": "B0C1S6NZWP",
-      "storeUrl": "https://www.amazon.com/Call-Swat-Mission-secret-shooting/dp/B0C1S6NZWP",
-      "rewardedVideoURL": "https://files.catbox.moe/1jm52s.mp4"
+      "name": "Mega Car Racing Argon",
+      "packageName": "com.grand.gang.opn.crime.city",
+      "targetAsin": "B0FY7XDPB9",
+      "storeUrl": "https://www.amazon.com/Impossible-Mega-Ramp-Stunt-Crazy/dp/B0FY7XDPB9",
+      "rewardedVideoURL": "https://files.catbox.moe/kehy6w.mp4"
     },
     {
       "name": "Car Driving Simulator OL",
